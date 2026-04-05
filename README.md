@@ -50,3 +50,52 @@ This project applies Natural Language Processing (NLP) techniques to analyze cus
 
 ### Confusion Matrix
 <img width="211" height="86" alt="image" src="https://github.com/user-attachments/assets/276e399a-6390-4c1d-b828-2ee32d509369" />
+
+
+### Key Findings
+- Service quality is the most critical factor influencing customer satisfaction  
+- Positive reviews highlight:
+  - Food quality  
+  - Friendly staff  
+  - Overall experience  
+- Negative reviews highlight:
+  - Service delays  
+  - Staff behavior issues  
+  - Pricing concerns  
+
+---
+
+## 📊 Visualizations
+- Word Cloud for all reviews  
+- Word Cloud for positive vs negative reviews  
+- Issue distribution charts  
+
+---
+
+## 🛠️ Tools & Technologies
+- Python  
+- Pandas  
+- Scikit-learn  
+- Matplotlib  
+- WordCloud  
+
+---
+
+## 💡 Business Impact
+This project demonstrates how NLP can be used to:
+- Understand customer feedback at scale  
+- Identify service issues  
+- Support data-driven decision making in service industries  
+
+---
+
+## 🚀 Future Improvements
+- Implement deep learning models (BERT, LSTM)
+- Add real-time review analysis system
+- Deploy as a web application
+
+---
+
+## 🔗 Author
+BSc (Hons) Applied Statistics Student  
+Aspiring Data Scientist | NLP Enthusiast
