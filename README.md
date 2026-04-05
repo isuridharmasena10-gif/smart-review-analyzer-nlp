@@ -44,5 +44,9 @@ This project applies Natural Language Processing (NLP) techniques to analyze cus
 ---
 
 ## 📈 Results
+<img width="803" height="349" alt="image" src="https://github.com/user-attachments/assets/a17987ff-1e8a-4899-bae7-6f1efcc49821" />
+<img width="582" height="311" alt="image" src="https://github.com/user-attachments/assets/806f411f-34bf-48a2-b7ca-513711f9fcc3" />
+<img width="815" height="538" alt="image" src="https://github.com/user-attachments/assets/381a523f-c0e1-4e9e-8bc0-7aa66d77444b" />
 
 ### Confusion Matrix
+<img width="211" height="86" alt="image" src="https://github.com/user-attachments/assets/276e399a-6390-4c1d-b828-2ee32d509369" />
